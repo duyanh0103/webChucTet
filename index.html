@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Chúc mừng năm mới 2026</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Nhạc Tết -->
+  <audio id="tetMusic"
+    src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_5c81a9f6f4.mp3"
+    preload="auto">
+  </audio>
+
+  <div class="container">
+    <h1 class="page-heading">🎉 Chúc mừng năm mới 2026 🎉</h1>
+
+    <!-- Progress -->
+    <div class="progress-wrapper">
+      <span class="year-label year-start">2025</span>
+      <div class="progress-bar">
+          <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <span class="year-label year-end">2026</span>
+
+
+
+      <div class="train" id="train"><img src="assert/train.png" alt="" srcset=""></div>
+    </div>
+
+    <!-- Message box -->
+    <div class="message-box" id="messageBox">
+    <div class="liquid-extra"></div>
+      <h2 id="title"></h2>
+      <p id="message"></p>
+
+      <div class="qr-box">
+        <p class="qr-text">🎁 Lì xì đầu năm</p>
+        <img
+          src="https://img.vietqr.io/image/VPB-0703392256-compact.png"
+          alt="QR chuyển khoản"
+        />
+        <p class="qr-note">Quét mã để chuyển khoản may mắn 💖</p>
+      </div>
+    </div>
+
+    <button class="replay-btn" id="replayBtn">
+      🔁 Chạy lại chuyến tàu
+    </button>
+    <audio id="bgMusic" loop></audio>
+
+    <div class="music-control">
+      <select id="musicSelect">
+        <option value="">🎵 Chọn nhạc Tết</option>
+        <option value="music/tet1.mp3">Xuân đã về</option>
+        <option value="music/tet2.mp3">Ngày Tết quê em</option>
+        <option value="music/tet3.mp3">Happy New Year</option>
+      </select>
+
+      <button id="playMusicBtn">▶ Phát nhạc</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
